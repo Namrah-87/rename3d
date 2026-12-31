@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rename3d"
+version = "0.1.0"
+description = "Rename 3D print files exported from Bambu Studio, PrusaSlicer, or OrcaSlicer with material and print time."
+readme = "readme.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+rename3d = "rename3d:main"

@@ -103,5 +103,6 @@ def main() -> None:
         rename_file(Path(f))
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == "__main__": 
+    main() 
+                 
